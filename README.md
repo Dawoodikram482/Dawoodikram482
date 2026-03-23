@@ -122,6 +122,3 @@ Polyglot microservices architecture (Java + Python), FastAPI services, deployed 
 
 ---
 
-<p align="center">
-  <i>Open to Software Engineer and ML Engineer roles starting August 2026 · Based in Amsterdam, Netherlands</i>
-</p>
