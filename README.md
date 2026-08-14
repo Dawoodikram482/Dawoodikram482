@@ -2,7 +2,7 @@
 <h3 align="center">ML Engineer & Backend Developer · Amsterdam, Netherlands</h3>
 
 <p align="center">
-  Final-year Information Technology student at Hogeschool Inholland, graduating July 2026. I build production-ready AI and backend systems. From RAG pipelines and ML microservices to scalable APIs and cloud deployments. Currently designing a plugin-based ML microservice for medical blood-analysis instruments at RR Mechatronics. Previously delivered AI solutions for clients in healthcare and finance, co-founded a startup, and led a backend team of 3 engineers.
+  Information Technology graduate, building production-ready AI and backend systems. From RAG pipelines and ML microservices to scalable APIs and cloud deployments. Currently designing a plugin-based ML microservice for medical blood-analysis instruments at RR Mechatronics. Previously delivered AI solutions for clients in healthcare and finance, co-founded a startup, and led a backend team of 3 engineers.
 </p>
 
 <p align="center">
