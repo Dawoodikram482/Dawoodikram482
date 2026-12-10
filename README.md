@@ -105,16 +105,6 @@ Polyglot microservices architecture (Java + Python), FastAPI services, deployed 
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Dawoodikram482&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="Top Languages"/>
-</p>
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dawoodikram482&show_icons=true&locale=en&theme=tokyonight" alt="GitHub Stats"/>
-</p>
-
----
 
 ## 🌍 Languages
 
